@@ -1,0 +1,11 @@
+## 🔄 RICEF to SAP BTP Mapping
+
+| **RICEF Component** | **SAP GUI (ECC/S/4HANA)**         | **SAP BTP Equivalent**                                      | **Modern Tools/Tech**                                      |
+|---------------------|-----------------------------------|-------------------------------------------------------------|------------------------------------------------------------|
+| **R – Reports**     | Classical/ALV Reports, SQVI       | Fiori Analytical Apps, CDS Views, UI5 Dashboards            | CDS Annotations, Fiori Elements, SAPUI5, BAS               |
+| **I – Interfaces**  | IDocs, RFCs, BAPIs                | OData APIs, REST APIs, Event Mesh, CPI                      | SAP API Management, CPI, SPROXY, Destination Service       |
+| **C – Conversions** | LSMW, BDC, Custom Programs         | Data Migration Cockpit, ETL Tools, BTP Data Services       | SAP Data Intelligence, Cloud Integration                   |
+| **E – Enhancements**| User Exits, BADI, Implicit Enhancements | In-App Extensibility, Side-by-Side Extensibility      | Key User Tools, RAP Extensions, CAP, ABAP Cloud            |
+| **F – Forms**       | Smartforms, Adobe Forms           | Adobe Forms in BTP, UI5 PDF Generation, Email Templates     | Adobe Document Services, UI5 PDF Libraries                 |
+| **W – Workflows**   | SAP Business Workflow             | SAP Build Process Automation, Workflow Service              | SAP Build, BTP Workflow, Business Rules                    |
+
